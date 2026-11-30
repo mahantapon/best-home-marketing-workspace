@@ -200,11 +200,11 @@ button{cursor:pointer;color:inherit;font:inherit}
 .compare figcaption{position:absolute;top:10px;left:10px;background:#fffe;border-radius:99px;padding:0 10px;font-size:12.5px;font-weight:700}
 .tt-refs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 .tt-ref{background:#16181d;border-radius:18px;overflow:hidden;position:relative;aspect-ratio:9/16.5;color:#fff}
-.tt-ref .ph-tt{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:14px;background:linear-gradient(160deg,#2a2e38,#121317)}
+.tt-ref .ph-tt{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:14px;background:linear-gradient(180deg,transparent 42%,rgba(0,0,0,.88) 86%);text-shadow:0 1px 3px #0008}
 .tt-ref .ph-tt b{font-size:14px;line-height:1.45}
 .tt-ref .ph-tt small{font-size:11.5px;opacity:.7}
 .tt-ref .play{z-index:4}
-.tt-ref .btn{z-index:3;top:42%}
+.tt-ref .btn{z-index:3;top:12px;right:12px;left:auto;transform:none;width:42px;height:42px;font-size:14px}
 .refcats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 .refcats .card{padding:16px}
 .refcats b{font-size:30px;line-height:1}
@@ -383,6 +383,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .totline p.small{color:#cfc9be;margin-top:6px}
 @media (max-width:1050px){.chq{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:720px){.chq{grid-template-columns:1fr}.flow .fr{grid-template-columns:1fr;gap:8px}.flow .arr{text-align:left;transform:rotate(90deg);width:26px}}
+.tt-ref .thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.sw.l,.slots i.l{background:#ffc2d1}
+.ttgoal{background:#111;color:#fff;border-radius:var(--r);padding:24px 26px}
+.ttgoal .lab{font-size:13px;letter-spacing:.12em;color:#9aa0aa}
+.tg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.tg-big{font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1;letter-spacing:-.03em;margin-top:6px}
+.tg-big small{font-size:16px;font-weight:400;letter-spacing:0;margin-left:8px;color:#cfd3da}
+.tg-now{text-align:right}.tg-now b{display:block;font-size:30px;color:#25f4ee;line-height:1.1}.tg-now span{font-size:12.5px;color:#9aa0aa}
+.tg-track{position:relative;height:14px;background:#2a2d33;border-radius:99px;margin:22px 8px 6px}
+.tg-fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#25f4ee,#fe2c55)}
+.tg-track i{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:#111;border:3px solid #fff;transform:translate(-50%,-50%)}
+.tg-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:16px}
+.tg-steps div{background:#1d1f24;border-radius:12px;padding:10px 12px}
+.tg-steps b{display:block;font-size:21px;line-height:1.2}.tg-steps span{font-size:12px;color:#9aa0aa}
+.tg-steps div.now{box-shadow:inset 0 0 0 1.5px #25f4ee}
+.tg-steps div.end{background:#fe2c55}.tg-steps div.end span{color:#ffe1e8}
+.tg-math{margin-top:14px;font-size:14.5px;color:#cfd3da;line-height:1.7}
+.tg-math b{color:#fff}
+.ttgoal .src{color:#8a8f98}
+.steps.live .stp{border-bottom:1px solid var(--line)}
+.goal-dark{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:#111;color:#fff;border-color:#111}
+.goal-dark .h2{color:#fff}
+@media (max-width:900px){.steps.live{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.tg-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.tg-now{text-align:left}}
 @media print{.top{position:static}.view{display:block!important;break-before:page}.tabs,.next-row{display:none}}
 </style>
 </head>
@@ -419,8 +444,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="hero">
       <div>
         <span class="sticker">แผนคอนเทนต์ best home</span>
-        <h1 class="h-big mt-s">4 ช่องทาง<br>ลงของ <span class="hl">ไม่ซ้ำกัน</span></h1>
-        <p class="sub">FB กับ IG ให้คนเชื่อใจ · TikTok กับ YouTube Shorts ให้คนรู้จัก · มี CEO เป็นหน้าแบรนด์ทุกช่อง</p>
+        <h1 class="h-big mt-s">4 ช่องทาง<br><span class="hl">คนละหน้าที่</span></h1>
+        <p class="sub">FB กับ IG ให้คนเชื่อใจ · TikTok กับ YouTube Shorts ให้คนรู้จัก · มี CEO เป็นหน้าแบรนด์ทุกช่อง · คลิปทำครั้งเดียว ลงได้หลายช่อง</p>
         <p class="tiny muted mt-s">กดปุ่มด้านบน หรือการ์ดช่องทางด้านล่าง เพื่อดูแผนทีละช่อง (ใช้ลูกศร ← → บนคีย์บอร์ดเปลี่ยนหน้าได้)</p>
       </div>
       <div class="hero-art" aria-hidden="true">
@@ -435,12 +460,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <p class="h3">สรุปสำหรับผู้บริหาร</p>
         <ol>
           <li><b>ทีมมี 2 คน</b> หัวหน้าทีมวางระบบและตรวจงาน น้อง 1 คนผลิตทุกชิ้น</li>
-          <li><b>น้องทำสัปดาห์ละ 7–9 ชิ้น</b> รูป 2–3 ชุด + คลิปสั้น 5–6 ตัว · Facebook และ Instagram ช่องละ 5 โพสต์ ลงรูปสลับกับคลิป · TikTok และ YouTube Shorts ช่องละ 5–6 คลิป (TikTok อาจมีรูปบางสัปดาห์) · คลิปทำครั้งเดียวใช้ได้ทุกช่อง</li>
-          <li><b>CEO เป็นแกนหลัก</b> ไปไซต์ถ่ายคลิป 1 วันทุก 2 สัปดาห์ ลงสัปดาห์ละ 2 คลิป</li>
-          <li><b>วัดผลจากลูกค้าตรงกลุ่มที่ทักเข้ามา</b> เก็บตัวเลข 4 สัปดาห์แรกเป็นฐานก่อนตั้งเป้า</li>
-          <li><b>ขอผู้บริหารเคาะ 6 เรื่อง</b> เพื่อเริ่มได้ใน ธ.ค.</li>
+          <li><b>น้องทำสัปดาห์ละ 10–12 ชิ้น</b> รูป 2–3 ชุด + คลิปสั้น 5–6 ตัว + คลิปซอยจาก Live 3 ตัว · TikTok 8–9 คลิป · YouTube Shorts 5–6 คลิป · Facebook และ Instagram ช่องละ 5 โพสต์ ลงรูปสลับกับคลิป · คลิปทำครั้งเดียวใช้ได้หลายช่อง</li>
+          <li><b>CEO เป็นแกนหลัก</b> ไปไซต์ถ่ายคลิป 1 วันทุก 2 สัปดาห์ ลงสัปดาห์ละ 2 คลิป และไลฟ์ TikTok วันเดียวกัน</li>
+          <li><b>เป้า TikTok 10,000 ผู้ติดตาม</b> ภายใน 30 มิ.ย. 2570 (ตอนนี้ 2,755)</li>
+          <li><b>วัดผลจากลูกค้าตรงกลุ่มที่ทักเข้ามา</b> เก็บตัวเลข 4 สัปดาห์แรกเป็นฐาน แล้วตั้งเป้ายอดทัก</li>
+          <li><b>ขอผู้บริหารเคาะ 5 เรื่อง</b> เพื่อเริ่มได้ใน ธ.ค.</li>
         </ol>
-        <button class="nbtn pri" data-go="ask">ดู 6 เรื่องที่ขออนุมัติ →</button>
+        <button class="nbtn pri" data-go="ask">ดู 5 เรื่องที่ขออนุมัติ →</button>
       </div>
       <div class="card">
         <p class="h3">ตอนนี้เราอยู่ตรงไหน</p>
@@ -459,7 +485,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <button class="cc" data-go="facebook" style="--c:var(--fb)"><div class="top-band"><svg><use href="#i-fb"/></svg><b>Facebook</b></div><div class="body"><span class="role">บ้านหลัก ให้ลูกค้าเช็กว่าเราทำงานจริง</span><div class="pills"><span style="--pc:#ffe7b8">หน้างาน</span><span style="--pc:#e6ddff">AI Info</span><span style="--pc:#d5f7e8">ความรู้</span><span style="--pc:#dcefff">B/A</span><span style="--pc:#ece6ff">CEO</span></div><div class="go">5 โพสต์/สัปดาห์ รูปสลับคลิป<em>→</em></div></div></button>
       <button class="cc" data-go="instagram" style="--c:var(--ig)"><div class="top-band"><svg><use href="#i-ig"/></svg><b>Instagram</b></div><div class="body"><span class="role">หน้าร้านสวยๆ ให้คนเซฟเก็บ</span><div class="pills"><span style="--pc:#ffe7b8">หน้างาน</span><span style="--pc:#e6ddff">AI Info</span><span style="--pc:#d5f7e8">ความรู้</span><span style="--pc:#dcefff">B/A</span><span style="--pc:#ece6ff">CEO</span></div><div class="go">5 โพสต์/สัปดาห์ + Stories<em>→</em></div></div></button>
       <button class="cc" data-go="tiktok" style="--c:var(--yt)"><div class="top-band"><svg><use href="#i-yt"/></svg><b>YouTube</b></div><div class="body"><span class="role">Shorts อย่างเดียว ใช้ไฟล์เดียวกับ TikTok</span><div class="pills"><span style="--pc:#d5f7e8">ความรู้</span><span style="--pc:#ffd9e8">เฮฮา</span><span style="--pc:#ece6ff">CEO</span></div><div class="go">Shorts 5–6 คลิป/สัปดาห์<em>→</em></div></div></button>
-      <button class="cc" data-go="tiktok" style="--c:var(--tt)"><div class="top-band"><svg><use href="#i-tt"/></svg><b>TikTok</b></div><div class="body"><span class="role">เวทีหาคนใหม่ ให้คนจำหน้าและมุก</span><div class="pills"><span style="--pc:#d5f7e8">ความรู้</span><span style="--pc:#ffd9e8">เฮฮา</span><span style="--pc:#ece6ff">CEO</span></div><div class="go">5–6 คลิป/สัปดาห์<em>→</em></div></div></button>
+      <button class="cc" data-go="tiktok" style="--c:var(--tt)"><div class="top-band"><svg><use href="#i-tt"/></svg><b>TikTok</b></div><div class="body"><span class="role">เวทีหาคนใหม่ ให้คนจำหน้าและมุก</span><div class="pills"><span style="--pc:#d5f7e8">ความรู้</span><span style="--pc:#ffd9e8">เฮฮา</span><span style="--pc:#ece6ff">CEO</span></div><div class="go">8–9 คลิป/สัปดาห์ + Live<em>→</em></div></div></button>
     </div>
 
 
@@ -578,10 +604,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="ch-head" style="--c:#111">
       <span class="duo"><span class="big-ic" style="box-shadow:-2px -2px 0 #25f4ee inset,2px 2px 0 #fe2c55 inset"><svg><use href="#i-tt"/></svg></span><span class="big-ic" style="background:var(--yt)"><svg><use href="#i-yt"/></svg></span></span>
       <div><h1>TikTok + YouTube Shorts</h1><p>คลิปไฟล์เดียวกัน ลง 2 ช่อง ใช้หาคนใหม่ที่ยังไม่รู้จักเรา ให้เขาจำหน้าและมุกได้ก่อนชื่อบริษัท</p></div>
-      <div class="stats"><div class="stat"><b>5–6</b><span>คลิป/สัปดาห์ ต่อช่อง</span></div><div class="stat"><b>15–90</b><span>วินาที</span></div></div>
+      <div class="stats"><div class="stat"><b>8–9</b><span>คลิป TikTok/สัปดาห์</span></div><div class="stat"><b>5–6</b><span>Shorts/สัปดาห์</span></div><div class="stat"><b>Live</b><span>ทุก 2 สัปดาห์</span></div></div>
     </div>
-    <div class="mixbar mt"><span style="--f:2;--c:#d9cdfa">CEO 2</span><span style="--f:1;--c:#8ee6bf">ความรู้ 1</span><span style="--f:1;--c:#ff9ec1">เฮฮา 1</span><span style="--f:1;--c:#c9b8ff">AI คลิป 1</span><span style="--f:1;--c:#e8f7ef">คลิปที่ 6 (ถ้าทัน)</span></div>
-    <p class="tiny muted mt-s"><b>TikTok และ YouTube Shorts ช่องละ 5–6 คลิป</b> ไฟล์เดียวกัน ไม่ทำคลิปยาว · TikTok บางสัปดาห์อาจลงรูปแบบภาพปัด 1 โพสต์ (รูปชุดเดียวกับ Facebook) ส่วน YouTube ไม่ลงรูป · คลิป 2–3 ตัวในนี้ลง Facebook และ Instagram ด้วย</p>
+    <div class="mixbar mt"><span style="--f:2;--c:#d9cdfa">CEO 2</span><span style="--f:1;--c:#8ee6bf">ความรู้ 1</span><span style="--f:1;--c:#ff9ec1">เฮฮา 1</span><span style="--f:1;--c:#c9b8ff">AI คลิป 1</span><span style="--f:3;--c:#ffc2d1">ซอยจาก Live 3</span><span style="--f:1;--c:#e8f7ef">+1 ถ้าทัน</span></div>
+    <p class="tiny muted mt-s"><b>TikTok 8–9 คลิป</b> = คลิปหลัก 5–6 + คลิปซอยจาก Live 3 · <b>YouTube Shorts 5–6 คลิป</b> ใช้ไฟล์คลิปหลัก ไม่ลงรูป (คลิปซอยจาก Live ตัวไหนดีค่อยลงเพิ่ม) · TikTok บางสัปดาห์อาจลงรูปแบบภาพปัด 1 โพสต์ · ไม่ทำคลิปยาว · คลิป 2–3 ตัวลง Facebook และ Instagram ด้วย</p>
+
+    <div class="ttgoal mt">
+      <div class="tg-head">
+        <div><span class="lab">เป้า TikTok</span><p class="tg-big">10,000<small>ผู้ติดตาม ภายใน 30 มิ.ย. 2570</small></p></div>
+        <div class="tg-now"><b>2,755</b><span>ตอนนี้ (ดูวันที่ 24 พ.ย. 2569)</span></div>
+      </div>
+      <div class="tg-track" aria-hidden="true"><div class="tg-fill" style="width:27.5%"></div><i style="left:35%"></i><i style="left:55%"></i><i style="left:77%"></i><i style="left:100%"></i></div>
+      <div class="tg-steps">
+        <div class="now"><b>2,755</b><span>ตอนนี้</span></div>
+        <div><b>3,500</b><span>31 ธ.ค. 2569 · เดือนแรกตั้งระบบ</span></div>
+        <div><b>5,500</b><span>28 ก.พ. 2570</span></div>
+        <div><b>7,700</b><span>30 เม.ย. 2570</span></div>
+        <div class="end"><b>10,000</b><span>30 มิ.ย. 2570</span></div>
+      </div>
+      <p class="tg-math">ต้องเพิ่มอีก <b>7,245 คน ใน 7 เดือน</b> เฉลี่ยราว <b>1,000 คนต่อเดือน</b> หรือ <b>250 คนต่อสัปดาห์</b> · ถ้าลงสัปดาห์ละ 8–9 คลิป ต้องได้เฉลี่ยคลิปละราว 30 คน · ตัวเร่งหลักคือคลิป CEO และ Live ที่ทำให้คนจำหน้าได้</p>
+      <p class="src">เป็นเป้าที่ตั้งไว้ ไม่ใช่ตัวเลขคาดการณ์ ตอนนี้ยังไม่มีข้อมูลว่าช่องโตเดือนละเท่าไร · ทบทวนเป้ารายทางหลังเก็บตัวเลข 4 สัปดาห์แรก (ม.ค. 2570)</p>
+    </div>
 
     <div class="ch-layout mt">
       <div>
@@ -591,6 +634,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <div class="se" style="--c:#d5f7e8"><b>ความรู้หน้างาน · 1 คลิป</b><p>โฟร์แมนอธิบายที่ไซต์ คลิปละ 1 จุด</p><span class="q">"รอยร้าวแบบนี้ อย่าปล่อยไว้"</span></div>
           <div class="se" style="--c:#ffd9e8"><b>เฮฮา · 1 คลิป</b><p>มุกจากงานจริง เริ่มจากบอสกับทีม</p><span class="q">"ให้บอสทายราคาของในไซต์"</span></div>
           <div class="se" style="--c:#e6ddff"><b>AI คลิป · 1 คลิป</b><p>คลิปความรู้ที่ทำในเว็บ MARKETING</p><span class="q">"ตึกแถวหลายคูหา รวมเป็นบ้านเดียวได้ไหม"</span></div>
+          <div class="se" style="--c:#ffe0e8"><b>ซอยจาก Live · 3 คลิป</b><p>ตัดช่วงที่ CEO ตอบคำถามสดได้ดี ช่วงละ 30–60 วิ ลง TikTok</p><span class="q">"ผนังร้าวแบบนี้ ต้องรื้อไหม" (ตอบสดในไลฟ์)</span></div>
+          <div class="se" style="--c:#fff1cc"><b>รูปภาพปัด · บางสัปดาห์</b><p>ใช้รูปชุดเดียวกับ Facebook ลงเฉพาะ TikTok ไม่ต้องทำเพิ่ม</p><span class="q">"4 สไตล์บ้านท้าแดดเมืองไทย"</span></div>
+        </div>
+
+        <h2 class="h2 mt">TikTok Live แล้วซอยเป็นคลิปสั้น</h2>
+        <p class="small muted mt-s">ไลฟ์ทุก 2 สัปดาห์ ในวันถ่าย CEO ที่ไซต์ ไม่ต้องนัด CEO เพิ่ม ไลฟ์ 1 ครั้งได้คลิปสั้นใช้ 2 สัปดาห์</p>
+        <div class="steps live mt-s">
+          <div class="stp"><span class="t">ก่อนไลฟ์</span><b>ตั้งหัวข้อ 1 เรื่อง</b><p>ประกาศล่วงหน้า 2 วัน เตรียมคำถามสำรอง 5 ข้อจากแชทลูกค้า และขอความยินยอมเจ้าของบ้านก่อนไลฟ์ในไซต์</p></div>
+          <div class="stp"><span class="t">ไลฟ์ 30–45 นาที</span><b>CEO เดินไซต์ ตอบสด</b><p>น้องถือมือถือถ่าย หัวหน้าทีมดูคอมเมนต์และส่งคำถามให้ CEO</p></div>
+          <div class="stp"><span class="t">หลังไลฟ์</span><b>ซอยได้ 6 คลิป</b><p>ตัดช่วงตอบคำถามดีๆ ช่วงละ 30–60 วิ ใส่ hook กับซับ ลง TikTok สัปดาห์ละ 3 ตัว</p></div>
+          <div class="stp"><span class="t">ใช้ต่อ</span><b>คำถามจริงจากไลฟ์</b><p>เก็บเป็นหัวข้อคลิป CEO ตอบเองรอบหน้า และเป็นคำถามที่พบบ่อยของทีมขาย</p></div>
+        </div>
+        <div class="card mt-s" style="background:#fff8e6">
+          <b class="h3">กติกาตอนไลฟ์</b>
+          <div class="ideas-list"><div>ถามราคาบ้านตัวเองหรือขอนัดดูหน้างาน ชวนทัก LINE ให้ทีมขายตอบต่อ ไม่ตีราคาสด</div><div>ไม่บอกว่าสำรวจหน้างานฟรี</div><div>ไม่ถ่ายหน้าลูกค้าหรือของในบ้านที่ไม่ได้ขอความยินยอม</div><div>ไม่พูดถึงคู่แข่งโดยชื่อ</div></div>
         </div>
 
         <h2 class="h2 mt">คลิปเฮฮา เริ่มจากของที่ทำได้แน่ก่อน</h2>
@@ -612,7 +670,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <div id="tt-profile" class="mt-s"></div>
           <p class="src">ตัวเลขดูจากหน้าโปรไฟล์วันที่ 24 พ.ย. 2569</p>
         </div>
-        <div class="kpis mt"><b>วัดผลด้วย</b><span>ดูจบกี่ %</span><span>แชร์</span><span>ผู้ติดตามใหม่</span><span>คอมเมนต์ถามเรื่องบ้าน</span></div>
+        <div class="kpis mt"><b>วัดผลด้วย</b><span>ดูจบกี่ %</span><span>แชร์</span><span>ผู้ติดตามใหม่</span><span>คอมเมนต์ถามเรื่องบ้าน</span><span>คนดูไลฟ์</span></div>
       </div>
       <div class="side-phone">
         <div class="phone"><div class="scr" style="background:#111">
@@ -653,7 +711,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <span class="lab">คาแรกเตอร์</span><p class="char">สองคนนั่งคุยกันที่โต๊ะ ฝั่งชายพูดตรงๆ จริงจัง ฝั่งหญิงมีอารมณ์ขัน</p>
         <div class="use"><b>best home เอามาใช้</b>ให้ CEO คู่กับคนในทีม 1 คน คนหนึ่งจริงจัง คนหนึ่งฮา แล้วใช้รูปแบบ "เลือก A หรือ B" กับ "จัดอันดับ" กับวัสดุและแบบบ้าน</div>
       </div>
-      <div class="pair"><div class="tt-ref"><button class="play" data-embed="tt" data-id="7586974649242701076" aria-label="เล่นคลิป Tier list จัดอันดับสินค้า"></button><span class="btn">▶</span><div class="ph-tt"><b>Tier list จัดอันดับสินค้า</b><small>1:49 นาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><button class="play" data-embed="tt" data-id="7597738083060026645" aria-label="เล่นคลิป This or That เลือกอย่างใดอย่างหนึ่ง"></button><span class="btn">▶</span><div class="ph-tt"><b>This or That เลือกอย่างใดอย่างหนึ่ง</b><small>2:04 นาที · กดเพื่อเล่น</small></div></div></div>
+      <div class="pair"><div class="tt-ref"><img class="thumb" src="media/tt-7586974649242701076.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7586974649242701076" aria-label="เล่นคลิป Tier list จัดอันดับสินค้า"></button><span class="btn">▶</span><div class="ph-tt"><b>Tier list จัดอันดับสินค้า</b><small>1:49 นาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><img class="thumb" src="media/tt-7597738083060026645.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7597738083060026645" aria-label="เล่นคลิป This or That เลือกอย่างใดอย่างหนึ่ง"></button><span class="btn">▶</span><div class="ph-tt"><b>This or That เลือกอย่างใดอย่างหนึ่ง</b><small>2:04 นาที · กดเพื่อเล่น</small></div></div></div>
     </div>
     <div class="refch">
       <div>
@@ -664,7 +722,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <span class="lab">คาแรกเตอร์</span><p class="char">พูดตรงๆ ไม่อ้อม คอนเทนต์แบบเรียลๆ มีความฮาที่ขัดกับบุคลิกของเจ้าของ</p>
         <div class="use"><b>best home เอามาใช้</b>ต้นแบบของ "CEO ตอบเอง": พูดกับกล้องตรงๆ คลิปละ 1 เรื่อง ถือมือถือถ่ายเองได้ ไม่ต้องมีฉาก</div>
       </div>
-      <div class="pair"><div class="tt-ref"><button class="play" data-embed="tt" data-id="7612868659731549441" aria-label="เล่นคลิป เกล็ดความรู้สั้น"></button><span class="btn">▶</span><div class="ph-tt"><b>เกล็ดความรู้สั้น</b><small>28 วินาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><button class="play" data-embed="tt" data-id="7610370793582759185" aria-label="เล่นคลิป CEO เล่าเรื่องตัวเอง"></button><span class="btn">▶</span><div class="ph-tt"><b>CEO เล่าเรื่องตัวเอง</b><small>1:34 นาที · กดเพื่อเล่น</small></div></div></div>
+      <div class="pair"><div class="tt-ref"><img class="thumb" src="media/tt-7612868659731549441.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7612868659731549441" aria-label="เล่นคลิป เกล็ดความรู้สั้น"></button><span class="btn">▶</span><div class="ph-tt"><b>เกล็ดความรู้สั้น</b><small>28 วินาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><img class="thumb" src="media/tt-7610370793582759185.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7610370793582759185" aria-label="เล่นคลิป CEO เล่าเรื่องตัวเอง"></button><span class="btn">▶</span><div class="ph-tt"><b>CEO เล่าเรื่องตัวเอง</b><small>1:34 นาที · กดเพื่อเล่น</small></div></div></div>
     </div>
     <div class="refch">
       <div>
@@ -675,7 +733,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         
         <div class="use"><b>best home เอามาใช้</b>เล่าที่มาของบริษัทเป็นตอนสั้นๆ และทำคลิปชีวิตคนในไซต์ เช่น "3 คนที่ทุกไซต์งานต้องมี"</div>
       </div>
-      <div class="pair"><div class="tt-ref"><button class="play" data-embed="tt" data-id="7416986960159460624" aria-label="เล่นคลิป Brand story เล่าเป็นตอน"></button><span class="btn">▶</span><div class="ph-tt"><b>Brand story เล่าเป็นตอน</b><small>37 วินาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><button class="play" data-embed="tt" data-id="7702785308168932629" aria-label="เล่นคลิป ชีวิตคนในที่ทำงาน"></button><span class="btn">▶</span><div class="ph-tt"><b>ชีวิตคนในที่ทำงาน</b><small>20 วินาที · กดเพื่อเล่น</small></div></div></div>
+      <div class="pair"><div class="tt-ref"><img class="thumb" src="media/tt-7416986960159460624.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7416986960159460624" aria-label="เล่นคลิป Brand story เล่าเป็นตอน"></button><span class="btn">▶</span><div class="ph-tt"><b>Brand story เล่าเป็นตอน</b><small>37 วินาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><img class="thumb" src="media/tt-7702785308168932629.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7702785308168932629" aria-label="เล่นคลิป ชีวิตคนในที่ทำงาน"></button><span class="btn">▶</span><div class="ph-tt"><b>ชีวิตคนในที่ทำงาน</b><small>20 วินาที · กดเพื่อเล่น</small></div></div></div>
     </div>
     <div class="refch">
       <div>
@@ -686,7 +744,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <span class="lab">คาแรกเตอร์</span><p class="char">เจ้าของลงมาทำเอง ใช้สินค้าของตัวเองให้ดู ทดสอบสินค้าให้เห็น ดูเข้าถึงง่าย</p>
         <div class="use"><b>best home เอามาใช้</b>ต้นแบบของ "เดินไซต์กับ CEO": CEO ลงมือตรวจและทดสอบงานจริงให้ดูหน้ากล้อง</div>
       </div>
-      <div class="pair"><div class="tt-ref"><button class="play" data-embed="tt" data-id="7546545654609317136" aria-label="เล่นคลิป เจ้าของโชว์สินค้าเอง"></button><span class="btn">▶</span><div class="ph-tt"><b>เจ้าของโชว์สินค้าเอง</b><small>58 วินาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><button class="play" data-embed="tt" data-id="7413685603432238354" aria-label="เล่นคลิป เจ้าของเล่าเรื่องในออฟฟิศ"></button><span class="btn">▶</span><div class="ph-tt"><b>เจ้าของเล่าเรื่องในออฟฟิศ</b><small>1:51 นาที · กดเพื่อเล่น</small></div></div></div>
+      <div class="pair"><div class="tt-ref"><img class="thumb" src="media/tt-7546545654609317136.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7546545654609317136" aria-label="เล่นคลิป เจ้าของโชว์สินค้าเอง"></button><span class="btn">▶</span><div class="ph-tt"><b>เจ้าของโชว์สินค้าเอง</b><small>58 วินาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><img class="thumb" src="media/tt-7413685603432238354.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7413685603432238354" aria-label="เล่นคลิป เจ้าของเล่าเรื่องในออฟฟิศ"></button><span class="btn">▶</span><div class="ph-tt"><b>เจ้าของเล่าเรื่องในออฟฟิศ</b><small>1:51 นาที · กดเพื่อเล่น</small></div></div></div>
     </div>
     <div class="refch">
       <div>
@@ -697,7 +755,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <span class="lab">คาแรกเตอร์</span><p class="char">เล่าเรื่องสนุกๆ แบบสั้นๆ ไม่ใช่นั่งเล่าเรื่องยาว</p>
         <div class="use"><b>best home เอามาใช้</b>คลิป POV 15–30 วินาที จากมุมมองเจ้าของบริษัทรับเหมา ใช้กับคลิปเฮฮา "บอสกับทีม"</div>
       </div>
-      <div class="pair"><div class="tt-ref"><button class="play" data-embed="tt" data-id="7385858853776264449" aria-label="เล่นคลิป POV สั้น"></button><span class="btn">▶</span><div class="ph-tt"><b>POV สั้น</b><small>19 วินาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><button class="play" data-embed="tt" data-id="7712047162774883636" aria-label="เล่นคลิป POV กับสินค้า"></button><span class="btn">▶</span><div class="ph-tt"><b>POV กับสินค้า</b><small>54 วินาที · กดเพื่อเล่น</small></div></div></div>
+      <div class="pair"><div class="tt-ref"><img class="thumb" src="media/tt-7385858853776264449.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7385858853776264449" aria-label="เล่นคลิป POV สั้น"></button><span class="btn">▶</span><div class="ph-tt"><b>POV สั้น</b><small>19 วินาที · กดเพื่อเล่น</small></div></div><div class="tt-ref"><img class="thumb" src="media/tt-7712047162774883636.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7712047162774883636" aria-label="เล่นคลิป POV กับสินค้า"></button><span class="btn">▶</span><div class="ph-tt"><b>POV กับสินค้า</b><small>54 วินาที · กดเพื่อเล่น</small></div></div></div>
     </div>
 
     <h2 class="h2 mt">สรุป: 6 แนวที่หยิบมาใช้กับ best home</h2>
@@ -725,7 +783,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="ch-head" style="--c:var(--ink)">
       <span class="big-ic" style="color:var(--sun)">CEO</span>
       <div><h1>CEO branding</h1><p>คนจ้างงานหลักล้านอยากรู้ว่าใครรับผิดชอบบ้านของเขา เราจะให้ CEO เป็นหน้าที่คนเห็นบ่อยที่สุด</p></div>
-      <div class="stats"><div class="stat"><b>1 วัน</b><span>ทุก 2 สัปดาห์ ที่ไซต์</span></div><div class="stat"><b>2 คลิป</b><span>ต่อสัปดาห์</span></div></div>
+      <div class="stats"><div class="stat"><b>1 วัน</b><span>ทุก 2 สัปดาห์ ที่ไซต์</span></div><div class="stat"><b>2 คลิป</b><span>ต่อสัปดาห์</span></div><div class="stat"><b>Live</b><span>วันเดียวกับวันถ่าย</span></div></div>
     </div>
 
     <div class="card mt" style="background:#fff8e6;text-align:center;padding:26px">
@@ -749,11 +807,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
     <h2 class="h2 mt">คลิปตัวอย่างจากโฟลเดอร์ ref <span class="tiny muted" style="font-weight:700">กดเพื่อเล่นจาก TikTok</span></h2>
     <div class="tt-refs mt-s">
-      <div class="tt-ref"><button class="play" data-embed="tt" data-id="7645515491787738388" aria-label="เล่นคลิป ผู้บริหารเดินคุยที่ไซต์"></button><span class="btn">▶</span><div class="ph-tt"><b>ผู้บริหารเดินคุยที่ไซต์บ้านเดี่ยว</b><small>ใช้กับ: เดินไซต์กับ CEO</small></div></div>
-      <div class="tt-ref"><button class="play" data-embed="tt" data-id="7685249384648297736" aria-label="เล่นคลิป นั่งคุยช็อตเดียว"></button><span class="btn">▶</span><div class="ph-tt"><b>นั่งคุยช็อตเดียว ซับคำสำคัญตัวใหญ่</b><small>ใช้กับ: CEO ตอบเอง</small></div></div>
-      <div class="tt-ref"><button class="play" data-embed="tt" data-id="7643361634165001490" aria-label="เล่นคลิป ถ่ายครั้งเดียวตัดได้หลายตัว"></button><span class="btn">▶</span><div class="ph-tt"><b>ถ่ายครั้งเดียว ตัดเป็นคลิปสั้นได้หลายตัว</b><small>ใช้กับ: เดินไซต์กับ CEO</small></div></div>
-      <div class="tt-ref"><button class="play" data-embed="tt" data-id="7250476610917387525" aria-label="เล่นคลิป แบ่งหัวข้อเป็นข้อ"></button><span class="btn">▶</span><div class="ph-tt"><b>แบ่งหัวข้อเป็นข้อชัดเจน</b><small>ใช้กับ: CEO ตอบเอง</small></div></div>
-      <div class="tt-ref"><button class="play" data-embed="tt" data-id="7698321435130940679" aria-label="เล่นคลิป ซ้อนภาพแบบกับหน้างาน"></button><span class="btn">▶</span><div class="ph-tt"><b>ซ้อนภาพแบบกับภาพหน้างานจริง</b><small>ใช้กับ: บันทึก CEO</small></div></div>
+      <div class="tt-ref"><img class="thumb" src="media/tt-7645515491787738388.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7645515491787738388" aria-label="เล่นคลิป ผู้บริหารเดินคุยที่ไซต์"></button><span class="btn">▶</span><div class="ph-tt"><b>ผู้บริหารเดินคุยที่ไซต์บ้านเดี่ยว</b><small>ใช้กับ: เดินไซต์กับ CEO</small></div></div>
+      <div class="tt-ref"><img class="thumb" src="media/tt-7685249384648297736.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7685249384648297736" aria-label="เล่นคลิป นั่งคุยช็อตเดียว"></button><span class="btn">▶</span><div class="ph-tt"><b>นั่งคุยช็อตเดียว ซับคำสำคัญตัวใหญ่</b><small>ใช้กับ: CEO ตอบเอง</small></div></div>
+      <div class="tt-ref"><img class="thumb" src="media/tt-7643361634165001490.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7643361634165001490" aria-label="เล่นคลิป ถ่ายครั้งเดียวตัดได้หลายตัว"></button><span class="btn">▶</span><div class="ph-tt"><b>ถ่ายครั้งเดียว ตัดเป็นคลิปสั้นได้หลายตัว</b><small>ใช้กับ: เดินไซต์กับ CEO</small></div></div>
+      <div class="tt-ref"><img class="thumb" src="media/tt-7250476610917387525.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7250476610917387525" aria-label="เล่นคลิป แบ่งหัวข้อเป็นข้อ"></button><span class="btn">▶</span><div class="ph-tt"><b>แบ่งหัวข้อเป็นข้อชัดเจน</b><small>ใช้กับ: CEO ตอบเอง</small></div></div>
+      <div class="tt-ref"><img class="thumb" src="media/tt-7698321435130940679.jpg" alt="" loading="lazy"><button class="play" data-embed="tt" data-id="7698321435130940679" aria-label="เล่นคลิป ซ้อนภาพแบบกับหน้างาน"></button><span class="btn">▶</span><div class="ph-tt"><b>ซ้อนภาพแบบกับภาพหน้างานจริง</b><small>ใช้กับ: บันทึก CEO</small></div></div>
     </div>
     <p class="src">คลิปเหล่านี้เป็นของแบรนด์อื่น เอามาให้ดูโครงคลิปเท่านั้น ห้ามลอก · ต้นแบบที่เรามีแล้ว: Reel "งบบานปลาย" ในแท็บ Facebook</p>
 
@@ -768,16 +826,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="view" id="v-week" role="tabpanel">
   <div class="wrap">
     <span class="sticker">1 สัปดาห์ · เดือน ธ.ค.</span>
-    <h1 class="h-big mt-s">ทุกช่อง สัปดาห์ละ <span class="hl">5–6 โพสต์</span></h1>
-    <p class="sub">คลิปทำครั้งเดียว ลงได้ทุกช่อง Facebook กับ Instagram ลงรูปสลับกับคลิป ส่วน TikTok กับ YouTube ลงคลิปเป็นหลัก</p>
+    <h1 class="h-big mt-s">สัปดาห์ละ <span class="hl">23–25 โพสต์</span></h1>
+    <p class="sub">TikTok ลงมากที่สุด 8–9 คลิป เพราะเป็นช่องหาคนใหม่ (เป้า 10,000 ผู้ติดตาม) · Facebook กับ Instagram ช่องละ 5 โพสต์ สลับรูปกับคลิป · YouTube 5–6 คลิป · คลิปทำครั้งเดียว ลงได้หลายช่อง</p>
 
     <h2 class="h2 mt">แต่ละช่องลงอะไร</h2>
-    <div class="legend mt-s"><span><i class="sw p"></i>รูป</span><span><i class="sw v"></i>คลิป</span><span><i class="sw o"></i>ถ้าทัน หรือบางสัปดาห์</span></div>
+    <div class="legend mt-s"><span><i class="sw p"></i>รูป</span><span><i class="sw v"></i>คลิป</span><span><i class="sw l"></i>คลิปซอยจาก Live</span><span><i class="sw o"></i>ถ้าทัน หรือบางสัปดาห์</span></div>
     <div class="chq mt-s">
       <div class="card"><div class="hd"><span class="chip-ic" style="background:var(--fb)"><svg><use href="#i-fb"/></svg></span>Facebook</div><div class="num">5<small>โพสต์/สัปดาห์</small></div><div class="slots"><i class="p">รูป</i><i class="v">คลิป</i><i class="p">รูป</i><i class="v">คลิป</i><i class="p">รูป</i></div><p class="how">ลงรูปสลับกับคลิป สัปดาห์ไหนมีรูปหน้างานเยอะก็ลงรูปมาก สัปดาห์ไหนคลิปดีก็ลงคลิปมาก รวมให้ได้ 5 โพสต์</p><p class="ex2">เช่น รูป 3 + คลิป 2 หรือ รูป 2 + คลิป 3</p></div>
       <div class="card"><div class="hd"><span class="chip-ic" style="background:var(--ig)"><svg><use href="#i-ig"/></svg></span>Instagram</div><div class="num">5<small>โพสต์/สัปดาห์</small></div><div class="slots"><i class="p">รูป</i><i class="v">คลิป</i><i class="p">รูป</i><i class="v">คลิป</i><i class="p">รูป</i></div><p class="how">เหมือน Facebook ใช้รูปและคลิปชุดเดียวกัน รูปทำเป็นภาพปัด และลง Stories ทุกวันทำงาน</p><p class="ex2">ไม่ต้องทำงานเพิ่มจาก Facebook</p></div>
-      <div class="card"><div class="hd"><span class="chip-ic" style="background:#111"><svg><use href="#i-tt"/></svg></span>TikTok</div><div class="num">5–6<small>คลิป/สัปดาห์</small></div><div class="slots"><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="o">+1</i></div><p class="how">ลงคลิปทุกตัวของสัปดาห์ บางสัปดาห์อาจลงรูปแบบภาพปัด 1 โพสต์ โดยใช้รูปชุดเดียวกับ Facebook</p><p class="ex2">CEO 2 · ความรู้ 1–2 · เฮฮา 1 · AI คลิป 1</p></div>
-      <div class="card"><div class="hd"><span class="chip-ic" style="background:var(--yt)"><svg><use href="#i-yt"/></svg></span>YouTube Shorts</div><div class="num">5–6<small>คลิป/สัปดาห์</small></div><div class="slots"><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="o">+1</i></div><p class="how">เหมือน TikTok ใช้ไฟล์เดียวกัน แต่ไม่ลงรูป เพราะ Shorts เป็นคลิปอย่างเดียว</p><p class="ex2">ไม่ทำคลิปยาว</p></div>
+      <div class="card"><div class="hd"><span class="chip-ic" style="background:#111"><svg><use href="#i-tt"/></svg></span>TikTok</div><div class="num">8–9<small>คลิป/สัปดาห์</small></div><div class="slots"><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="l">Live</i><i class="l">Live</i><i class="l">Live</i><i class="o">+1</i></div><p class="how">คลิปหลัก 5–6 ตัว + คลิปซอยจาก Live 3 ตัว ลงทุกตัว บางสัปดาห์อาจลงรูปแบบภาพปัดเพิ่ม 1 โพสต์</p><p class="ex2">เป้า 10,000 ผู้ติดตาม ภายใน มิ.ย. 2570</p></div>
+      <div class="card"><div class="hd"><span class="chip-ic" style="background:var(--yt)"><svg><use href="#i-yt"/></svg></span>YouTube Shorts</div><div class="num">5–6<small>คลิป/สัปดาห์</small></div><div class="slots"><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="v">คลิป</i><i class="o">+1</i></div><p class="how">ลงคลิปหลักไฟล์เดียวกับ TikTok ไม่ลงรูป เพราะ Shorts เป็นคลิปอย่างเดียว คลิปซอยจาก Live ตัวไหนดีค่อยลงเพิ่ม</p><p class="ex2">ไม่ทำคลิปยาว</p></div>
     </div>
 
     <h2 class="h2 mt">น้องทำอะไร แล้วเอาไปลงที่ไหน</h2>
@@ -785,8 +843,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="flow mt-s">
       <div class="fr"><div class="src"><span>คลิปสั้น</span><b>5–6 ตัว</b><span>CEO 2 · ความรู้ 1–2 · เฮฮา 1 · AI คลิป 1</span></div><div class="arr">→</div><div class="dest"><span><span class="chip-ic" style="background:#111"><svg><use href="#i-tt"/></svg></span>TikTok ทุกตัว</span><span><span class="chip-ic" style="background:var(--yt)"><svg><use href="#i-yt"/></svg></span>YouTube Shorts ทุกตัว</span><span><span class="chip-ic" style="background:var(--fb)"><svg><use href="#i-fb"/></svg></span>Facebook เลือก 2–3 ตัว</span><span><span class="chip-ic" style="background:var(--ig)"><svg><use href="#i-ig"/></svg></span>Instagram เลือก 2–3 ตัว</span></div></div>
       <div class="fr"><div class="src"><span>ชุดรูป</span><b>2–3 ชุด</b><span>หน้างาน 1–2 · AI Info 1 · Before/After เมื่อมีงานเสร็จ</span></div><div class="arr">→</div><div class="dest"><span><span class="chip-ic" style="background:var(--fb)"><svg><use href="#i-fb"/></svg></span>Facebook ทุกชุด</span><span><span class="chip-ic" style="background:var(--ig)"><svg><use href="#i-ig"/></svg></span>Instagram ทุกชุด (ภาพปัด)</span><span><span class="chip-ic" style="background:#111"><svg><use href="#i-tt"/></svg></span>TikTok บางสัปดาห์ 1 ชุด</span><span class="no"><span class="chip-ic" style="background:var(--yt)"><svg><use href="#i-yt"/></svg></span><em>YouTube ไม่ลงรูป</em></span></div></div>
+      <div class="fr"><div class="src"><span>TikTok Live กับ CEO</span><b>ทุก 2 สัปดาห์</b><span>ไลฟ์จากไซต์ 30–45 นาที ในวันถ่าย CEO</span></div><div class="arr">→</div><div class="dest"><span><span class="chip-ic" style="background:#111"><svg><use href="#i-tt"/></svg></span>ซอยได้ 6 คลิป ลง TikTok สัปดาห์ละ 3</span><span><span class="chip-ic" style="background:var(--yt)"><svg><use href="#i-yt"/></svg></span>ตัวไหนดี ลง Shorts เพิ่มได้</span><span>คำถามจากไลฟ์ = หัวข้อคลิป CEO รอบหน้า</span></div></div>
     </div>
-    <div class="card totline mt-s"><p class="h3">น้องผลิต <b>7–9 ชิ้น</b> ต่อสัปดาห์ ได้โพสต์ราว <b>20–22 โพสต์</b></p><p class="small">Facebook 5 + Instagram 5 + TikTok 5–6 + YouTube 5–6 · สัดส่วนรูปกับคลิปใน Facebook และ Instagram ปรับได้ทุกสัปดาห์ แต่รวมต้องได้ 5 โพสต์</p></div>
+    <div class="card totline mt-s"><p class="h3">น้องผลิต <b>10–12 ชิ้น</b> ต่อสัปดาห์ ได้โพสต์ราว <b>23–25 โพสต์</b></p><p class="small">รูป 2–3 + คลิปหลัก 5–6 + คลิปซอยจาก Live 3 · Facebook 5 + Instagram 5 + TikTok 8–9 + YouTube 5–6 · สัดส่วนรูปกับคลิปใน Facebook และ Instagram ปรับได้ทุกสัปดาห์ แต่รวมต้องได้ 5 โพสต์</p></div>
 
     <h2 class="h2 mt">ลงวันไหน <span class="tiny muted" style="font-weight:400">ตัวอย่าง 1 สัปดาห์</span></h2>
     <div class="week-wrap mt-s">
@@ -795,11 +854,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <tbody>
           <tr><th class="c">Facebook</th><td><span class="pc" style="--c:#ffd27a">รูปหน้างาน<small>12:00</small></span></td><td><span class="pc" style="--c:#8ee6bf">คลิปความรู้<small>19:00</small></span></td><td><span class="pc" style="--c:#c9b8ff">รูป AI Info<small>12:00</small></span></td><td><span class="pc" style="--c:#d9cdfa">คลิป CEO<small>19:00</small></span></td><td><span class="pc" style="--c:#8fd0ff">รูป B/A หรือหน้างาน<small>12:00</small></span></td><td class="off"></td><td class="off"></td></tr>
           <tr><th class="c">Instagram</th><td><span class="pc" style="--c:#ffd27a">รูปหน้างาน<small>ภาพปัด</small></span></td><td><span class="pc" style="--c:#8ee6bf">Reels ความรู้</span></td><td><span class="pc" style="--c:#c9b8ff">รูป AI Info<small>ภาพปัด</small></span></td><td><span class="pc" style="--c:#d9cdfa">Reels CEO</span></td><td><span class="pc" style="--c:#8fd0ff">รูป B/A หรือหน้างาน<small>ภาพปัด</small></span></td><td class="off"></td><td class="off"></td></tr>
-          <tr><th class="c">TikTok + Shorts</th><td><span class="pc" style="--c:#d9cdfa">CEO ตอบเอง<small>19:00</small></span></td><td><span class="pc" style="--c:#8ee6bf">ความรู้<small>19:00</small></span></td><td><span class="pc" style="--c:#ff9ec1">เฮฮา<small>19:00</small></span></td><td><span class="pc" style="--c:#c9b8ff">AI คลิป<small>19:00</small></span></td><td><span class="pc" style="--c:#d9cdfa">CEO เดินไซต์<small>19:00</small></span></td><td><span class="pc" style="--c:#e8f7ef">คลิปที่ 6 หรือรูป<small>10:00 · รูปลงแค่ TikTok</small></span></td><td class="off"></td></tr>
+          <tr><th class="c">TikTok + Shorts</th><td><span class="pc" style="--c:#d9cdfa">CEO ตอบเอง<small>19:00</small></span></td><td><span class="pc" style="--c:#ffc2d1">ซอย Live<small>12:00 · TikTok</small></span><span class="pc" style="--c:#8ee6bf">ความรู้<small>19:00</small></span></td><td><span class="pc" style="--c:#ff9ec1">เฮฮา<small>19:00</small></span></td><td><span class="pc" style="--c:#ffc2d1">ซอย Live<small>12:00 · TikTok</small></span><span class="pc" style="--c:#c9b8ff">AI คลิป<small>19:00</small></span></td><td><span class="pc" style="--c:#d9cdfa">CEO เดินไซต์<small>19:00</small></span></td><td><span class="pc" style="--c:#e8f7ef">คลิปที่ 6 หรือรูป<small>10:00 · ถ้าทัน</small></span></td><td><span class="pc" style="--c:#ffc2d1">ซอย Live<small>10:00 · TikTok</small></span></td></tr>
+          <tr><th class="c">TikTok Live</th><td class="off"></td><td><span class="pc" style="--c:#fe9bb3">Live กับ CEO<small>12:15 · ทุก 2 สัปดาห์</small></span></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="tiny muted mt-s">ตัวอย่างนี้ Facebook/Instagram ลงรูป 3 + คลิป 2 · สัปดาห์ไหนคลิปดีกว่า สลับวันรูปเป็นคลิปได้ รวมยังเป็น 5 โพสต์ · Instagram Stories ลงทุกวันทำงาน จากรูปที่โฟร์แมนส่งมา</p>
+    <p class="tiny muted mt-s">ตัวอย่างนี้ Facebook/Instagram ลงรูป 3 + คลิป 2 · สัปดาห์ไหนคลิปดีกว่า สลับวันรูปเป็นคลิปได้ รวมยังเป็น 5 โพสต์ · Instagram Stories ลงทุกวันทำงาน จากรูปที่โฟร์แมนส่งมา · Live อยู่วันเดียวกับวันถ่าย CEO (ตัวอย่างนี้คือวันอังคาร)</p>
     <div class="grid g2 mt">
       <div class="card"><p class="h3">เวลาลง</p><p class="small" style="margin-top:6px">รูป 12:00 · คลิป 19:00 · เสาร์ 10:00 เป็นค่าตั้งต้น ยังไม่มีข้อมูลว่าเวลาไหนดีที่สุด จะปรับตามตัวเลขจริง</p></div>
       <div class="card later"><p class="h3">ตั้งแต่ ม.ค. ถ้าจับเวลาแล้วไหว</p><p class="small" style="margin-top:6px">ทำคลิปครบ 6 ตัวทุกสัปดาห์ · เฮฮา B (เมื่อมีคนสมัครใจ) · คลิปกึ่งโฆษณา 2 สัปดาห์ครั้ง</p></div>
@@ -813,14 +873,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="view" id="v-team" role="tabpanel">
   <div class="wrap">
     <span class="sticker">ทีมและกำลังคน</span>
-    <h1 class="h-big mt-s">ทีม 2 คน <span class="hl">ทำไหว</span><br>ถ้าทำสัปดาห์ละ 7–9 ชิ้น</h1>
+    <h1 class="h-big mt-s">ทีม 2 คน <span class="hl">ทำไหว</span><br>ถ้าทำสัปดาห์ละ 10–12 ชิ้น</h1>
     <p class="sub">คนผลิตมีคนเดียว แผนจึงออกแบบให้วันถ่าย CEO 1 วัน ได้คลิปที่มีคนออกกล้องครบทั้ง 2 สัปดาห์ แล้วค่อยเพิ่มจำนวนเมื่อจับเวลาจริงแล้วว่าไหว</p>
 
     <h2 class="h2 mt">ใครทำอะไร</h2>
     <div class="roles mt-s">
-      <div class="role"><span class="who">หัวหน้าทีม Marketing</span><b>วางระบบ + ตรวจงาน</b><ul><li>ดูแลระบบหลังบ้านและปฏิทินโพสต์</li><li>ตรวจและอนุมัติทุกชิ้นก่อนลง</li><li>เตรียมคำถามให้ CEO · ดูตัวเลข</li></ul><span class="note">ไม่ได้ผลิตภาพหรือคลิป · ใช้เวลาราว 4 ชม./สัปดาห์</span></div>
+      <div class="role"><span class="who">หัวหน้าทีม Marketing</span><b>วางระบบ + ตรวจงาน</b><ul><li>ดูแลระบบหลังบ้านและปฏิทินโพสต์</li><li>ตรวจและอนุมัติทุกชิ้นก่อนลง</li><li>เตรียมคำถามให้ CEO · ดูตัวเลข</li><li>ดูคอมเมนต์ตอนไลฟ์</li></ul><span class="note">ไม่ได้ผลิตภาพหรือคลิป · ใช้เวลาราว 4–5 ชม./สัปดาห์</span></div>
       <div class="role main"><span class="who">น้องคอนเทนต์ 1 คน</span><b>ผลิตทุกชิ้น</b><ul><li>ถ่าย ตัดต่อ ทำรูป</li><li>ออกไซต์เก็บภาพ</li><li>ลงปฏิทิน รอหัวหน้าทีมยืนยัน</li></ul><span class="note">จุดที่ต้องระวังกำลังคนที่สุด</span></div>
-      <div class="role"><span class="who">CEO</span><b>ออกกล้องที่ไซต์</b><ul><li>1 วัน ทุก 2 สัปดาห์</li><li>เดินไซต์ + ตอบคำถามลูกค้า</li></ul><span class="note">เดือนละ 2 วัน</span></div>
+      <div class="role"><span class="who">CEO</span><b>ออกกล้องที่ไซต์</b><ul><li>1 วัน ทุก 2 สัปดาห์</li><li>เดินไซต์ + ตอบคำถามลูกค้า</li><li>ไลฟ์ TikTok 30–45 นาที</li></ul><span class="note">เดือนละ 2 วัน</span></div>
       <div class="role"><span class="who">โฟร์แมนแต่ละไซต์</span><b>ส่งรูปหน้างาน</b><ul><li>ส่งทุกสัปดาห์ตามรายการช็อต</li><li>ถ่ายจากจุดเดิมทุกครั้ง</li></ul><span class="note">ต้องขอความร่วมมือ</span></div>
       <div class="role"><span class="who">AI ในเว็บ MARKETING</span><b>ช่วยงานซ้ำๆ</b><ul><li>AI Info ภาพและคลิป</li><li>ร่างแคปชั่น · ทำซับ</li></ul><span class="note">ทำตามคำสั่งรายชิ้น</span></div>
     </div>
@@ -833,15 +893,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <div class="on"><span>10:00</span><p><b>CEO เดินตรวจไซต์</b> ชี้จุดที่ทำดีและจุดที่ต้องแก้</p><em>คลิปสั้น 2 ตัว</em></div>
           <div class="on"><span>11:00</span><p><b>CEO ตอบคำถามลูกค้า 4 ข้อ</b> ยืนพูดที่ไซต์</p><em>คลิปสั้น 4 ตัว</em></div>
           <div class="on"><span>11:45</span><p><b>บอสกับทีม</b> มุกสั้นๆ 2 เรื่อง</p><em>คลิปเฮฮา 2 ตัว</em></div>
+          <div class="on"><span>12:15</span><p><b>TikTok Live กับ CEO</b> 30–45 นาที เดินไซต์ ตอบคำถามสด</p><em>ซอยได้ 6 คลิป</em></div>
           <div><span>13:00</span><p>โฟร์แมนอธิบายงาน 2 จุด</p><em>คลิปความรู้ 2 ตัว</em></div>
           <div><span>14:00</span><p>เก็บภาพประกอบและ Stories</p><em>ใช้ทั้งสัปดาห์</em></div>
         </div>
-        <p class="src">ตารางเวลาเป็นข้อเสนอ ปรับตามคิวของ CEO ได้ · CEO อยู่หน้ากล้องช่วง 10:00–12:00 ที่เหลือน้องเก็บงานต่อเอง</p>
+        <p class="src">ตารางเวลาเป็นข้อเสนอ ปรับตามคิวของ CEO ได้ · CEO อยู่หน้ากล้องช่วง 10:00–13:00 (รวมไลฟ์) ที่เหลือน้องเก็บงานต่อเอง</p>
       </div>
       <div>
         <div class="card" style="background:var(--ink);color:#f4efe6;border-color:var(--ink)">
           <p class="small" style="color:#a9a294">เป้าต่อวันถ่าย 1 วัน</p>
-          <div class="harvest"><div><b>10</b><span>คลิปสั้น</span></div><div><b>1</b><span>ชุดรูปหน้างาน</span></div></div>
+          <div class="harvest"><div><b>10</b><span>คลิปสั้น</span></div><div><b>1</b><span>ชุดรูปหน้างาน</span></div><div><b>+6</b><span>คลิปซอยจาก Live</span></div></div>
           <p class="small" style="color:#cfc9be;margin-top:14px">CEO 6 ตัว · ความรู้ 2 ตัว · เฮฮา 2 ตัว · พอใช้ 2 สัปดาห์พอดี (CEO ใช้ 4 ตัว เหลือ 2 ตัวเก็บสำรองไว้ใช้ตอนวันถ่ายเลื่อน)</p>
         </div>
         <div class="card mt-s">
@@ -856,13 +917,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="wk">สัปดาห์ที่ 1</div>
       <div class="d"><b>จ.</b>วางหัวข้อ · ทำ AI Info</div>
       <div class="d field"><b>อ.</b>วันถ่าย CEO ที่ไซต์<small>ทั้งวัน</small></div>
-      <div class="d"><b>พ.</b>ตัดคลิป CEO ตอบเอง</div>
+      <div class="d"><b>พ.</b>ตัดคลิป CEO ตอบเอง · ซอย Live 3 ตัว</div>
       <div class="d"><b>พฤ.</b>ตัดคลิปเดินไซต์ + ความรู้</div>
       <div class="d"><b>ศ.</b>ตัดคลิปเฮฮา · ลงปฏิทินสัปดาห์หน้า</div>
       <div class="wk">สัปดาห์ที่ 2</div>
       <div class="d"><b>จ.</b>AI Info · Before/After</div>
       <div class="d field"><b>อ.</b>ออกไซต์เก็บรูป<small>ครึ่งวัน</small></div>
-      <div class="d"><b>พ.</b>ตัดคลิปชุดสัปดาห์ที่ 2</div>
+      <div class="d"><b>พ.</b>ตัดคลิปชุดสัปดาห์ที่ 2 · ซอย Live อีก 3 ตัว</div>
       <div class="d"><b>พฤ.</b>งานค้าง · เก็บคลิปสำรอง</div>
       <div class="d"><b>ศ.</b>สรุปตัวเลข · เตรียมรอบถัดไป</div>
     </div>
@@ -871,29 +932,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <h2 class="h2 mt">ชั่วโมงงานของน้อง ต่อ 2 สัปดาห์ <span class="tiny muted" style="font-weight:400">ตัวเลขในแถบ = ชั่วโมง</span></h2>
     <div class="grid g2 mt-s">
       <div class="card">
-        <div class="row" style="justify-content:space-between"><p class="h3">เดือน ธ.ค. · 7–9 ชิ้น/สัปดาห์</p><span class="pill" style="background:var(--sun-soft)">แนะนำให้เริ่มแบบนี้</span></div>
-        <div class="cap mt-s"><span style="--f:8;--c:#c9b8ff">8</span><span style="--f:5;--c:#ffd27a">5</span><span style="--f:12;--c:#8fd0ff">12</span><span style="--f:22;--c:#8ee6bf">22</span><span style="--f:6;--c:#ffb3cf">6</span><span style="--f:27;--c:var(--paper-2)">เหลือ 27</span></div><div class="capkey"><span style="--c:#c9b8ff">วันถ่าย CEO</span><span style="--c:#ffd27a">ออกไซต์</span><span style="--c:#8fd0ff">งานประจำวัน</span><span style="--c:#8ee6bf">ผลิตชิ้นงาน</span><span style="--c:#ffb3cf">แก้งานตามที่ตรวจ</span></div>
-        <p class="small mt-s"><b>ใช้ราว 53 จาก 80 ชม.</b> เหลือเผื่อ 27 ชม. (คิดเผื่อที่สัปดาห์ละ 10 ชิ้น มากกว่าแผนจริง)</p>
-        <p class="small muted">คิดเผื่อ: รูป 4 ชุด (หน้างาน 2 · AI Info 1 · B/A 1) + คลิป 6 ตัว (CEO 2 · ความรู้ 2 · เฮฮา 1 · AI คลิป 1)</p>
+        <div class="row" style="justify-content:space-between"><p class="h3">เดือน ธ.ค. · 10–12 ชิ้น/สัปดาห์</p><span class="pill" style="background:var(--sun-soft)">แนะนำให้เริ่มแบบนี้</span></div>
+        <div class="cap mt-s"><span style="--f:8;--c:#c9b8ff">8</span><span style="--f:5;--c:#ffd27a">5</span><span style="--f:12;--c:#8fd0ff">12</span><span style="--f:22;--c:#8ee6bf">22</span><span style="--f:5;--c:#ffc2d1">5</span><span style="--f:6;--c:#ffb3cf">6</span><span style="--f:22;--c:var(--paper-2)">เหลือ 22</span></div><div class="capkey"><span style="--c:#c9b8ff">วันถ่าย CEO</span><span style="--c:#ffd27a">ออกไซต์</span><span style="--c:#8fd0ff">งานประจำวัน</span><span style="--c:#8ee6bf">ผลิตชิ้นงาน</span><span style="--c:#ffc2d1">ซอยคลิป Live</span><span style="--c:#ffb3cf">แก้งานตามที่ตรวจ</span></div>
+        <p class="small mt-s"><b>ใช้ราว 58 จาก 80 ชม.</b> เหลือเผื่อ 22 ชม. (คิดที่จำนวนเต็มทุกช่อง)</p>
+        <p class="small muted">คิดเผื่อ: รูป 4 ชุด (หน้างาน 2 · AI Info 1 · B/A 1) + คลิปหลัก 6 ตัว (CEO 2 · ความรู้ 2 · เฮฮา 1 · AI คลิป 1) + คลิปซอยจาก Live 3 ตัว · ตัวไลฟ์อยู่ในวันถ่าย CEO แล้ว</p>
       </div>
       <div class="card">
         <div class="row" style="justify-content:space-between"><p class="h3">ตั้งแต่ ม.ค. · เพิ่มเฮฮา B + กึ่งโฆษณา</p><span class="pill">ถ้าจับเวลาแล้วไหว</span></div>
-        <div class="cap mt-s"><span style="--f:8;--c:#c9b8ff">8</span><span style="--f:5;--c:#ffd27a">5</span><span style="--f:12;--c:#8fd0ff">12</span><span style="--f:28;--c:#8ee6bf">28</span><span style="--f:6;--c:#ffb3cf">6</span><span style="--f:21;--c:var(--paper-2)">เหลือ 21</span></div><div class="capkey"><span style="--c:#c9b8ff">วันถ่าย CEO</span><span style="--c:#ffd27a">ออกไซต์</span><span style="--c:#8fd0ff">งานประจำวัน</span><span style="--c:#8ee6bf">ผลิตชิ้นงาน</span><span style="--c:#ffb3cf">แก้งานตามที่ตรวจ</span></div>
-        <p class="small mt-s"><b>ใช้ราว 59 จาก 80 ชม.</b> เหลือเผื่อ 21 ชม.</p>
+        <div class="cap mt-s"><span style="--f:8;--c:#c9b8ff">8</span><span style="--f:5;--c:#ffd27a">5</span><span style="--f:12;--c:#8fd0ff">12</span><span style="--f:28;--c:#8ee6bf">28</span><span style="--f:5;--c:#ffc2d1">5</span><span style="--f:6;--c:#ffb3cf">6</span><span style="--f:16;--c:var(--paper-2)">เหลือ 16</span></div><div class="capkey"><span style="--c:#c9b8ff">วันถ่าย CEO</span><span style="--c:#ffd27a">ออกไซต์</span><span style="--c:#8fd0ff">งานประจำวัน</span><span style="--c:#8ee6bf">ผลิตชิ้นงาน</span><span style="--c:#ffc2d1">ซอยคลิป Live</span><span style="--c:#ffb3cf">แก้งานตามที่ตรวจ</span></div>
+        <p class="small mt-s"><b>ใช้ราว 64 จาก 80 ชม.</b> เหลือเผื่อ 16 ชม.</p>
         <p class="small muted">เพิ่มความรู้อีก 1 · เฮฮา B 1 และคลิปกึ่งโฆษณา 1 ตัวต่อ 2 สัปดาห์</p>
       </div>
     </div>
-    <p class="src">คิดจากวันทำงาน 10 วัน วันละ 8 ชม. · เวลาต่อชิ้นเป็นค่าประมาณจากแผนของทีมวันที่ 13 พ.ย. 2569 (รูปหน้างาน 40 นาที · คลิปคนพูด 1.5 ชม. · AI คลิป 45 นาที) ยังไม่ได้จับเวลาจริง จึงจะจับเวลา 2 สัปดาห์แรกก่อนตัดสินใจเพิ่มงาน</p>
+    <p class="src">คิดจากวันทำงาน 10 วัน วันละ 8 ชม. · เวลาต่อชิ้นเป็นค่าประมาณจากแผนของทีมวันที่ 13 พ.ย. 2569 (รูปหน้างาน 40 นาที · คลิปคนพูด 1.5 ชม. · AI คลิป 45 นาที) และคลิปซอยจาก Live คิดตัวละราว 45 นาที เท่ากับ AI คลิป ยังไม่ได้จับเวลาจริง จึงจะจับเวลา 2 สัปดาห์แรกก่อนตัดสินใจเพิ่มงาน</p>
 
     <div class="grid g2 mt">
       <div class="card">
         <p class="h3">ถ้าไม่ทัน ตัดตามลำดับนี้</p>
         <ol class="cut"><li>เฮฮา B และคลิปกึ่งโฆษณา (ของ ม.ค.)</li><li>ความรู้หน้างานตัวที่ 2 (ของ ม.ค.)</li><li>คลิปเฮฮา</li><li>CEO ตัวที่ 2 ของสัปดาห์</li></ol>
-        <p class="small muted">ที่ห้ามหลุด: Facebook/Instagram ครบ 5 โพสต์ (มีรูปหน้างานอย่างน้อย 1) · TikTok/YouTube อย่างน้อย 5 คลิป · คลิป CEO สัปดาห์ละ 1 ตัว</p>
+        <p class="small muted">ที่ห้ามหลุด: Facebook/Instagram ครบ 5 โพสต์ (มีรูปหน้างานอย่างน้อย 1) · TikTok อย่างน้อย 8 คลิป · YouTube อย่างน้อย 5 คลิป · คลิป CEO สัปดาห์ละ 1 ตัว</p>
       </div>
       <div class="card">
         <p class="h3">ภาระของหัวหน้าทีม</p>
-        <p class="small" style="margin-top:6px">ราว 4 ชม. ต่อสัปดาห์: ตรวจ 7–9 ชิ้น ชิ้นละราว 15 นาที ประชุมวันจันทร์ 30 นาที และเตรียมคำถามให้ CEO</p>
+        <p class="small" style="margin-top:6px">ราว 4–5 ชม. ต่อสัปดาห์: ตรวจ 10–12 ชิ้น ชิ้นละราว 15 นาที ประชุมวันจันทร์ 30 นาที เตรียมคำถามให้ CEO และดูคอมเมนต์ตอนไลฟ์ 2 สัปดาห์ครั้ง</p>
         <p class="small muted" style="margin-top:6px">ตรวจวันละ 2 รอบ เวลา 11:30 และ 16:30 เพื่อไม่ให้งานของน้องค้าง · ตัวเลขเป็นค่าประมาณ</p>
       </div>
     </div>
@@ -905,31 +966,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="view" id="v-ask" role="tabpanel">
   <div class="wrap">
     <span class="sticker" style="--c:var(--pink)">ขอผู้บริหารเคาะ</span>
-    <h1 class="h-big mt-s">6 เรื่อง เพื่อ <span class="hl">เริ่มได้ ธ.ค.</span></h1>
-    <div class="asks six mt">
+    <h1 class="h-big mt-s">5 เรื่อง เพื่อ <span class="hl">เริ่มได้ ธ.ค.</span></h1>
+    <div class="asks mt">
       <div class="ask"><span class="no">1</span><b>เวลาของ CEO</b><p>ไปไซต์งานถ่ายคลิป 1 วัน ทุก 2 สัปดาห์ (เดือนละ 2 วัน) ล็อกวันและวันสำรองในปฏิทินล่วงหน้า</p><div class="tick"><span>ลอง 2 เดือนแล้วทบทวน</span></div></div>
       <div class="ask"><span class="no">2</span><b>คนในทีมออกกล้อง</b><p>ให้โฟร์แมนอธิบายงานหน้ากล้องได้ และเปิดให้คนที่สมัครใจมาร่วมเล่นคลิปเฮฮา</p><div class="tick"><span>ไม่บังคับใคร</span></div></div>
       <div class="ask"><span class="no">3</span><b>คลิปเฮฮาที่ไม่ขายของ</b><p>ให้ TikTok กับ YouTube มีคลิปบอสกับทีมสัปดาห์ละ 1 ตัว และเพิ่มคลิปชีวิตทีมเมื่อมีคนสมัครใจ</p><div class="tick"><span>ให้ช่องมีคนติดตามจริง</span></div></div>
-      <div class="ask"><span class="no">4</span><b>อุปกรณ์</b><p>ไมค์ไร้สาย 2 ตัว ขาตั้งหรือไม้กันสั่น ไฟ LED เล็ก</p><div class="tick"><span>ราคาต้องยืนยัน</span></div></div>
-      <div class="ask"><span class="no">5</span><b>งบบูสต์</b><p>บูสต์เฉพาะคลิปกึ่งโฆษณาที่ผลดีจริง เริ่ม ก.พ. 2570</p><div class="tick"><span>ตัวเลขต้องยืนยัน</span></div></div>
-      <div class="ask"><span class="no">6</span><b>ความร่วมมือจากทีมไซต์และทีมขาย</b><p>โฟร์แมนส่งรูปตามรายการช็อตทุกสัปดาห์ และขอความยินยอมถ่ายบ้านจากลูกค้าตั้งแต่ตอนเซ็นสัญญา</p><div class="tick"><span>ทีม Marketing มีคนผลิตคนเดียว</span></div></div>
+      <div class="ask"><span class="no">4</span><b>TikTok Live กับ CEO</b><p>ไลฟ์จากไซต์ 30–45 นาที ในวันถ่าย CEO ทุก 2 สัปดาห์ แล้วน้องซอยเป็นคลิปสั้น ไม่ต้องนัดวันเพิ่ม</p><div class="tick"><span>เริ่มรอบแรก ธ.ค.</span></div></div>
+      <div class="ask"><span class="no">5</span><b>ความร่วมมือจากทีมไซต์และทีมขาย</b><p>โฟร์แมนส่งรูปตามรายการช็อตทุกสัปดาห์ และขอความยินยอมถ่ายบ้านจากลูกค้าตั้งแต่ตอนเซ็นสัญญา</p><div class="tick"><span>ทีม Marketing มีคนผลิตคนเดียว</span></div></div>
     </div>
 
     <div class="north mt"><div><b class="h3">วัดผลจากอะไร</b><p>จำนวนลูกค้าตรงกลุ่มที่ทักเข้ามา (บ้านเดี่ยว กทม.–นนทบุรี กลุ่มหลักงบ 2 ล้านบาทขึ้นไป) นับจากระบบ Presale ทุกสัปดาห์ · ตอนนี้ระบบรู้ว่าลูกค้าทักมาทาง LINE หรือ Facebook แต่ยังไม่รู้ว่าเห็นคลิปไหน จึงจะเพิ่มคำถาม "รู้จักเราจากช่องไหน" ตอนรับเคส</p></div></div>
 
     <h2 class="h2 mt">เป้าเดือนแรก <span class="tiny muted" style="font-weight:400">วัดจากสิ่งที่ทีมคุมได้ก่อน</span></h2>
     <div class="goal mt-s">
-      <div class="card"><b>5 คลิปขึ้นไป</b><span>TikTok และ YouTube Shorts ลงได้ทุกสัปดาห์ ไม่ขาด</span></div>
+      <div class="card"><b>TikTok 8 คลิปขึ้นไป</b><span>ทุกสัปดาห์ และ YouTube Shorts 5 คลิปขึ้นไป ไม่ขาด</span></div>
       <div class="card"><b>CEO 2 คลิป</b><span>ลงครบทุกสัปดาห์ ไม่ขาดช่วง</span></div>
       <div class="card"><b>ตัวเลขฐานครบ</b><span>ยอดดู ผู้ติดตาม และยอดทักของทั้ง 4 ช่อง 4 สัปดาห์</span></div>
     </div>
-    <p class="src">เป้าจำนวนลูกค้าที่ทักและผู้ติดตาม จะเสนอในรอบทบทวน ม.ค. หลังมีตัวเลขฐานแล้ว</p>
+    <div class="card goal-dark mt-s"><div><p class="small" style="color:#9aa0aa">เป้า 7 เดือน</p><p class="h2">TikTok 10,000 ผู้ติดตาม</p><p class="small" style="color:#cfd3da">ภายใน 30 มิ.ย. 2570 · ตอนนี้ 2,755 · ต้องได้เฉลี่ยราว 1,000 คนต่อเดือน</p></div><button class="nbtn" data-go="tiktok">ดูเป้ารายทาง →</button></div>
+    <p class="src">เป้าจำนวนลูกค้าที่ทัก จะเสนอในรอบทบทวน ม.ค. หลังมีตัวเลขฐานแล้ว</p>
 
     <h2 class="h2 mt">แผน 3 เดือน</h2>
     <div class="phases mt-s">
-      <div class="phase"><span class="m">ธ.ค. 2569</span><b>เริ่ม</b><ul><li>ถ่าย CEO 2 รอบ</li><li>ผลิตสัปดาห์ละ 7–9 ชิ้น (รูป 2–3 · คลิป 5–6)</li><li>จับเวลาจริง และเก็บตัวเลขฐาน</li></ul></div>
-      <div class="phase"><span class="m">ม.ค. 2570</span><b>จับจังหวะ</b><ul><li>ดูตัวเลข 4 สัปดาห์ แบบไหนไม่เวิร์กก็ตัดออก</li><li>ทำคลิปครบ 6 ตัว ถ้าจับเวลาแล้วไหว</li><li>ตั้งเป้าแต่ละช่อง</li></ul></div>
-      <div class="phase"><span class="m">ก.พ. 2570</span><b>ขยาย</b><ul><li>เพิ่มซีรีส์ที่คนชอบที่สุด</li><li>บูสต์คลิปที่ผลดีที่สุด ถ้าได้อนุมัติงบ</li><li>สรุปผล 3 เดือนให้ผู้บริหาร</li></ul></div>
+      <div class="phase"><span class="m">ธ.ค. 2569</span><b>เริ่ม</b><ul><li>ถ่าย CEO + ไลฟ์ TikTok 2 รอบ</li><li>ผลิตสัปดาห์ละ 10–12 ชิ้น (TikTok 8–9 คลิป)</li><li>TikTok ถึง 3,500 คน</li><li>จับเวลาจริง และเก็บตัวเลขฐาน</li></ul></div>
+      <div class="phase"><span class="m">ม.ค. 2570</span><b>จับจังหวะ</b><ul><li>ดูตัวเลข 4 สัปดาห์ แบบไหนไม่เวิร์กก็ตัดออก</li><li>ทำคลิปครบ 6 ตัว ถ้าจับเวลาแล้วไหว</li><li>ตั้งเป้ายอดทักและช่องอื่น · TikTok ราว 4,500 คน</li></ul></div>
+      <div class="phase"><span class="m">ก.พ. 2570</span><b>ขยาย</b><ul><li>เพิ่มซีรีส์ที่คนชอบที่สุด</li><li>บูสต์คลิปที่ผลดีที่สุด (ขออนุมัติงบแยกตอนนั้น)</li><li>TikTok 5,500 คน · สรุปผล 3 เดือนให้ผู้บริหาร</li></ul></div>
     </div>
 
     <h2 class="h2 mt">กติกาที่ทุกชิ้นต้องผ่าน</h2>
